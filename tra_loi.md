@@ -1,0 +1,4 @@
+- Hàng A: Kiểm tra mốc ban ngày tiêu chuẩn để xác nhận các việc chưa hoàn thành có hạn hôm nay hoặc ngày mai theo giờ máy.
+- Hàng B: Chọn mốc 06:00 sáng (trước 07:00) để bắt bản lấy ngày theo giờ UTC bị lùi sang ngày hôm trước và lệch tập việc sắp đến hạn.
+- Hàng C: Chọn ngày cuối tháng 31/12 để bắt bản tính ngày mai bằng cách cộng 1 trực tiếp vào số ngày thay vì chuyển sang 01/01 năm sau.
+- Hàng D: Chọn mốc có cả việc đã hoàn thành và chưa hoàn thành trong hai ngày để bắt bản quên kiểm tra điều kiện chưa xong.
